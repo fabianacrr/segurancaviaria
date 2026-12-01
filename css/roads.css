@@ -1,0 +1,117 @@
+#roadProfile {
+  background: #fff;
+}
+.roadControls {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1.5fr auto;
+  gap: 12px;
+  align-items: end;
+  margin-top: 24px;
+}
+.roadControls label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  color: #51566a;
+}
+.roadControls select,
+.roadControls button,
+.roadActions button {
+  font: inherit;
+  border: 1px solid #ddd8e7;
+  border-radius: 4px;
+  padding: 10px;
+  background: white;
+  color: #303747;
+  min-width: 0;
+}
+.roadControls button {
+  background: #6554a4;
+  color: white;
+  border-color: #6554a4;
+  cursor: pointer;
+}
+.roadActions button {
+  cursor: pointer;
+  padding: 7px 10px;
+  color: #6554a4;
+}
+.roadHint,
+.roadCoverage {
+  color: #62577b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.roadTitle {
+  border-top: 1px solid #e6e1ee;
+  margin: 24px 0 15px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.roadTitle h2 {
+  font-size: 25px;
+  margin: 5px 0;
+}
+.roadTitle p {
+  margin: 0;
+  color: #666;
+}
+.roadCoverage {
+  margin: 14px 0;
+}
+.roadLimits {
+  border-left: 3px solid #6554a4;
+  background: #f5f4f8;
+  padding: 12px 18px;
+  margin-top: 18px;
+  line-height: 1.5;
+}
+.roadLimits h3 {
+  margin: 0;
+  font-size: 14px;
+}
+.roadLimits p {
+  margin: 6px 0 0;
+  font-size: 12px;
+}
+.roadActions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+@media (max-width: 900px) {
+  .roadControls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media print {
+  .roadControls,
+  .roadHint,
+  .roadActions {
+    display: none !important;
+  }
+  #roadProfile .pan-card {
+    padding: 8px;
+  }
+  #roadProfile .pan-kpi strong {
+    font-size: 18px;
+  }
+  #roadProfile .pan-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #roadProfile .roadTitle {
+    margin: 8px 0;
+    padding-top: 0;
+  }
+  #roadProfile .roadLimits {
+    margin-top: 8px;
+    padding: 8px;
+  }
+  #roadProfile .pan-rank {
+    gap: 5px;
+  }
+}

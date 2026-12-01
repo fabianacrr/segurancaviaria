@@ -49,7 +49,20 @@ O **Observatório de Segurança Viária** transforma dados da Polícia Rodoviár
 | Gráficos | SVG |
 | Publicação | GitHub Pages |
 
-O painel e os dados incorporados estão reunidos no arquivo `index.html`, sem necessidade de instalar dependências.
+O projeto funciona sem instalar dependências e carrega os dados de rodovias somente para o estado selecionado.
+
+## Organização do código
+
+```text
+index.html       Estrutura da página
+css/             Estilos do painel, rodovias e guia preventivo
+js/              Navegação, gráficos, consultas e exportações
+data/annual.js   Indicadores anuais de 2007 a 2025
+data/roads.js    Catálogo de estados e metadados das rodovias
+data/roads/      Bases de 2021 a 2025, separadas por estado
+```
+
+Os arquivos têm responsabilidades separadas. O formato das bases está documentado em [data/README.md](data/README.md).
 
 ## Executar localmente
 

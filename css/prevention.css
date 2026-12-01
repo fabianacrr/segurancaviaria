@@ -1,0 +1,81 @@
+.preventive {
+  margin: 24px 0;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #dcd6e8;
+  border-radius: 10px;
+  color: #303747;
+}
+.preventive-head {
+  border-left: 4px solid #6554a4;
+  padding-left: 14px;
+  margin-bottom: 18px;
+}
+.preventive h2 {
+  margin: 6px 0;
+}
+.preventive p {
+  line-height: 1.5;
+}
+.preventive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.preventive-grid article {
+  border: 1px solid #ded8e9;
+  border-radius: 6px;
+  padding: 16px;
+  min-width: 0;
+}
+.preventive-grid h3 {
+  font-size: 16px;
+  margin: 8px 0;
+}
+.preventive-grid h4 {
+  margin: 14px 0 4px;
+}
+.preventive-grid strong {
+  display: block;
+  font-size: 24px;
+  color: #6554a4;
+}
+.preventive-grid strong span {
+  font-size: 12px;
+  font-weight: normal;
+  color: #535566;
+}
+.preventive a {
+  color: #51418d;
+  text-decoration: underline;
+  font-size: 13px;
+}
+.preventive-check {
+  background: #f5f3f9;
+  padding: 16px;
+  margin-top: 16px;
+  border-radius: 6px;
+}
+.preventive-check label {
+  display: block;
+  margin: 9px 0;
+  font-size: 14px;
+}
+.preventive-check input {
+  accent-color: #6554a4;
+}
+.preventive small {
+  color: #6554a4;
+  font-weight: bold;
+}
+.preventive .roadHint {
+  margin-top: 12px;
+}
+@media print {
+  .preventive-grid article {
+    break-inside: avoid;
+  }
+  .preventive-check {
+    break-inside: avoid;
+  }
+}
